@@ -229,6 +229,7 @@ const destinations = {
         location: "Islamabad Capital Territory",
         category: "city",
         image: PHOTO_ISB,
+
         description: "Islamabad is Pakistan's modern green capital at the foot of the Margalla Hills. Faisal Mosque, Pakistan Monument, Daman-e-Koh, Lok Virsa Museum and Rawal Lake make it a clean and relaxing city to explore.",
         bestTime: "Best time to visit: October to April. July and August bring heavy monsoon rain.",
         activities: "Activities: Faisal Mosque, Margalla Hills hiking, Daman-e-Koh and Monal views, Lok Virsa Museum, Saidpur Village and shopping.",
