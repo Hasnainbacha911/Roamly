@@ -1,10 +1,14 @@
-const PHOTO_HUNZA  = "https://images.unsplash.com/photo-1599939571322-792a326991f2";
+const PHOTO_HUNZA  = "https://rozefstourism.com/wp-content/uploads/2021/08/hunza-valley-in-cherry-blossom.webp";
 const PHOTO_SWAT   = "https://lh3.googleusercontent.com/grass-cs/AABkmLdIX9lRaEsINEVJQnExfYQqdJ84XbDnXEnDIUd-wr8rQ59J-vyll9mpipWmL_MliGv1WK_Cv44AtyJPHE-4V4WOUrdp_2r6vfsnx945CNkaL82C9AMpFnEsMSjK5raxpFkyg4njGw_srsOl=w326-h312-n-k-no";
-const PHOTO_SKARDU = "https://images.unsplash.com/photo-1544735716-392fe2489ffa";
-const PHOTO_FAIRY  = "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b";
+const PHOTO_SKARDU = "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/33/16/cf/24/caption.jpg?w=500&h=500&s=1";
+const PHOTO_FAIRY  = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsKctIX38xx2OFqTbCUG0eH4mHi1slDM94U3mvmrPD0g&s=10";
 const PHOTO_MAHODAND = "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPSQKyvC_mziddkq81T-5zWC_QBplHAEOc3s0baLh35ghpeRfz3BPyTuMYSKUJEkeLvi1Ffg9Z1209vUHGo1tyyiYLlTZ-xRyp9qmZnVTIyiRfd4cYTM2hYKwoGli2ySibnzzupQ=s1360-w1360-h1020-rw";
 const PHOTO_LAHORE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk1xbYMktTx7hrgvdejToAyyjfMQQQgt4ioRfDWiQfdQ&s=10";
 const PHOTO_ISB = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSben05ZNPim05s2KgLgj-9FbOxOv869xCpUk1s7kLNPv3WM84GAgMCSE4&s=10";
+const PHOTO_KUMRAT = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4yA4bquXfRDwKHkQ170bnYtd8IFj0YQMud8zI_SnvvGiqxA-uB4M2U1Y&s=10"
+const PHOTO_SAIF = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdOs3i8kpalBtE2hxNwOKEpq3oE4gOT9W6bpEMFI52wFopdpgkpMDRCmIt&s=10";
+const PHOTO_NEELUM = "https://res.cloudinary.com/dyiffrkzh/image/upload/c_fill,f_auto,fl_progressive.strip_profile,g_center,h_400,q_auto,w_700/v1718952554/banbanjara/j4gff29jmaljv4bntd3z.jpg";
+const PHOTO_HINGOL = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7JF-LOQt-zvTRzMY0X-CVcbbeBpOmFClazckp0HF9NVYefL2rgBlxh5Bt&s=10";
 
 const destinations = {
     hunza: {
@@ -109,7 +113,7 @@ const destinations = {
         name: "Kumrat Valley",
         location: "Upper Dir, Khyber Pakhtunkhwa",
         category: "valley",
-        image: PHOTO_SWAT,
+        image: PHOTO_KUMRAT,
         description: "Kumrat is a green, forested valley on the Panjkora River with deodar forests, meadows, waterfalls and snow-capped peaks. It is known for Jahaz Banda, Katora Lake and riverside campsites.",
         bestTime: "Best time to visit: May to October.",
         activities: "Activities: Camping, bonfire nights, Jahaz Banda hike, Katora Lake trek, riverside walks and photography.",
@@ -132,7 +136,7 @@ const destinations = {
         name: "Lake Saif-ul-Muluk",
         location: "Kaghan Valley, Khyber Pakhtunkhwa",
         category: "lake",
-        image: PHOTO_FAIRY,
+        image: PHOTO_SAIF,
         description: "Lake Saif-ul-Muluk is a glacial lake at about 3,224 metres, with Malika Parbat reflected on its calm water. It is linked to the folk story of Prince Saif-ul-Muluk and the fairy Badri Jamala.",
         bestTime: "Best time to visit: June to September. The lake can stay partly frozen early in summer.",
         activities: "Activities: Jeep ride from Naran, pony ride, boating and photography.",
@@ -157,7 +161,7 @@ const destinations = {
         name: "Mahodand Lake",
         location: "Usho Valley, Swat",
         category: "lake",
-        image: PHOTO_SWAT,
+        image: PHOTO_MAHODAND,
         description: "Mahodand, the Lake of Fishes, is a beautiful glacial lake surrounded by pine forests and meadows, about 40 km from Kalam. The journey through Usho Valley, with its waterfalls and wild scenery, is as memorable as the lake.",
         bestTime: "Best time to visit: June to September. The road usually closes in winter.",
         activities: "Activities: Jeep safari from Kalam, boating, trout fishing, camping and photography.",
@@ -180,7 +184,7 @@ const destinations = {
         name: "Neelum Valley",
         location: "Azad Kashmir",
         category: "valley",
-        image: PHOTO_SWAT,
+        image: PHOTO_NEELUM,
         description: "Neelum Valley follows the turquoise Neelum River through Keran, Sharda, Kel and Arang Kel. Waterfalls, pine hills and small villages make it a favourite for peaceful nature trips.",
         bestTime: "Best time to visit: April to October. Autumn brings golden chinar leaves.",
         activities: "Activities: Scenic drives, Arang Kel cable car and hike, Ratti Gali Lake trek, riverside camping and photography.",
@@ -204,7 +208,7 @@ const destinations = {
         name: "Hingol National Park",
         location: "Makran Coast, Balochistan",
         category: "park",
-        image: PHOTO_SKARDU,
+        image: PHOTO_HINGOL,
         description: "Hingol is Pakistan's largest national park, stretching along the Makran Coastal Highway. It is famous for rock formations like the Princess of Hope and the Sphinx of Balochistan, Kund Malir beach, mud volcanoes and the Hinglaj Mata temple.",
         bestTime: "Best time to visit: October to March. Summer is extremely hot.",
         activities: "Activities: Makran Coastal Highway road trip, Kund Malir beach, mud volcano visit, wildlife watching and photography.",
