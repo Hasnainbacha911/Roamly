@@ -3,7 +3,7 @@ const PHOTO_SWAT   = "https://lh3.googleusercontent.com/grass-cs/AABkmLdIX9lRaEs
 const PHOTO_SKARDU = "https://images.unsplash.com/photo-1544735716-392fe2489ffa";
 const PHOTO_FAIRY  = "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b";
 const PHOTO_MAHODAND = "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TPSQKyvC_mziddkq81T-5zWC_QBplHAEOc3s0baLh35ghpeRfz3BPyTuMYSKUJEkeLvi1Ffg9Z1209vUHGo1tyyiYLlTZ-xRyp9qmZnVTIyiRfd4cYTM2hYKwoGli2ySibnzzupQ=s1360-w1360-h1020-rw";
-
+const PHOTO_LAHORE = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk1xbYMktTx7hrgvdejToAyyjfMQQQgt4ioRfDWiQfdQ&s=10";
 
 
 const destinations = {
@@ -254,7 +254,7 @@ const destinations = {
         name: "Lahore",
         location: "Punjab",
         category: "city",
-        image: PHOTO_HUNZA,
+        image: PHOTO_LAHORE,
         description: "Lahore is the cultural capital of Pakistan, a city of Mughal grandeur, gardens and food. Badshahi Mosque, Lahore Fort, Shalimar Gardens, Wazir Khan Mosque and the Walled City show centuries of history in one place.",
         bestTime: "Best time to visit: October to March. Summers are very hot.",
         activities: "Activities: Walled City walk, Badshahi Mosque and Lahore Fort, Wagah Border ceremony, Food Street evening and Anarkali shopping.",
