@@ -282,7 +282,7 @@ const cardContainer = document.getElementById("destinationCards");
 
 if (cardContainer) {
 
-.
+
     Object.keys(destinations).forEach(function (key) {
 
         const place = destinations[key];        // the box for this key
