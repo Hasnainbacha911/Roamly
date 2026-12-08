@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Roamly</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index.html">ROAM<span>LY.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a class="active" href="destinations.html">Destinations</a>
+    </nav>
+</header>
+
+<section class="page-heading">
+    <p class="tagline">FIND YOUR NEXT ADVENTURE</p>
+    <h1>Explore <span>Destinations</span></h1>
+    <p>Choose a destination and discover its beauty.</p>
+</section>
+
+<section class="section">
+    <input type="text" id="searchInput" class="search-box"
+           placeholder="Search destinations...">
+
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="mountain">Mountains</button>
+        <button class="filter-btn" data-filter="valley">Valleys</button>
+        <button class="filter-btn" data-filter="lake">Lakes</button>
+        <button class="filter-btn" data-filter="city">Cities</button>
+        <button class="filter-btn" data-filter="park">National Parks</button>
+    </div>
+
+    <div class="cards" id="destinationCards">
+        <!-- Cards are created by script.js (Part 2) from the destination data -->
+    </div>
+    <p id="noResults">No destinations found.</p>
+</section>
+
+<footer>
+    <h3>ROAMLY.</h3>
+    <p>Explore Pakistan. Experience the beauty.</p>
+    <p>© 2026 Roamly Travel Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
